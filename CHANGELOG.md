@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/gravity-ui/react-data-table/compare/v3.0.0...v3.0.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* configure trusted publishing ([6c45ee2](https://github.com/gravity-ui/react-data-table/commit/6c45ee26e19671c2ca5efd349b2b22f37a80d0fd))
+
 ## [3.0.0](https://github.com/gravity-ui/react-data-table/compare/v2.2.1...v3.0.0) (2026-11-12)
 
 
